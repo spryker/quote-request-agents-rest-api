@@ -35,6 +35,8 @@ patch:
               constraints:
                   - All:
                         constraints:
-                            - Type:
-                                  type: numeric
-                            - PositiveOrZero: ~
+                            - Sequentially:
+                                  constraints:
+                                      - Type:
+                                            type: numeric
+                                      - PositiveOrZero: ~
